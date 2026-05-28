@@ -1,0 +1,29 @@
+.titulo{
+    text-align: center;
+    color: rgb(62, 136, 193);
+}
+.texto1{
+    text-align: center;
+    
+}
+.menu{
+    text-align: right;
+}
+.texto2{
+    text-align: center;
+    color: rgb(62, 136, 193);
+}
+.formulario{
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    
+}
+header{
+    background-color:rgb(62, 136, 193);
+    padding: 30px;
+}
+.img{
+    text-align: center;
+    
+}
